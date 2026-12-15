@@ -28,7 +28,7 @@ body {
     color: var(--ink);
     background: var(--cream);
     width: 100%;
-    max-width: 144rem;
+    /*max-width: 144rem;*/
     margin: 0 auto;
 }
 
@@ -57,7 +57,26 @@ body {
 .site-header .btn {
     right: 4rem;
 }
+.site-nav a {
+    margin-inline-start: 2.8rem;
+    color: var(--ink);
+    text-decoration: none;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+}
 
+.logo {
+    color: var(--ink);
+    text-decoration: none;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 3.4rem;
+    letter-spacing: 0.9em;
+    text-transform: uppercase;
+}
 .btn {
     font-family: "Quicksand", sans-serif;
     font-weight: 600;
@@ -78,6 +97,7 @@ body {
     position: relative;
     padding: 8rem 4rem 9.6rem;
     border-bottom: 2px solid var(--ink);
+    overflow: hidden;
 }
 
 .hero__plant-right {
@@ -87,8 +107,26 @@ body {
 }
 .hero__plant-left {
     position: absolute;
-    top: -6rem;
+    bottom: -6rem;
     left: -6rem;
+    z-index: -1;
+}
+
+.eyebrow {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--rust);
+}
+
+.hero__lead {
+    width: 57.6rem;
+    margin-block-start: 2.4rem;
+    font-size: 1.6rem;
+    line-height: 1.625;
+    color: rgba(36, 30, 26, 0.8);
 }
 
 .hl {
@@ -102,6 +140,23 @@ body {
     background: var(--pink);
 }
 
+.hero__actions {
+    margin-top: 2.4rem;
+}
+.hero__actions .btn {
+    margin-right: 1.6rem;
+}
+
+.btn--ink {
+    background: var(--ink);
+    color: var(--cream);
+    box-shadow: 6px 6px 0 var(--rust);
+}
+.btn--outline {
+    background: transparent;
+    color: var(--ink);
+}
+
 .marquee {
     background: var(--yellow);
     border-top: 2px solid var(--ink);
@@ -113,4 +168,8 @@ body {
     letter-spacing: 0.32em;
     text-transform: uppercase;
     white-space: nowrap;
+}
+.marquee span {
+    color: var(--rust);
+    margin: 0 2.4rem;
 }
