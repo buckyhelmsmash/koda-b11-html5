@@ -330,3 +330,108 @@ body {
     font-size: 1.5rem;
     line-height: 1.5;
 }
+
+/*          RITUAL          */
+
+.ritual {
+    position: relative;
+    padding: 8rem 14.4rem;
+    background: #fff;
+    border-bottom: 2px solid var(--ink);
+}
+
+.ritual .eyebrow {
+    margin-block-end: 1.5rem;
+}
+.eyebrow--green {
+    color: var(--green-ink);
+}
+
+.ritual h2 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 6rem;
+    line-height: 1;
+}
+
+.ritual__cards {
+    position: relative;
+    height: 27rem;
+    margin-top: 3.6rem;
+    margin-inline: -1rem;
+}
+
+.ritual__card {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    margin-inline: 1rem;
+    padding: 2.4rem;
+    border: 2px solid var(--ink);
+}
+
+.ritual__card:nth-child(1) {
+    left: 0;
+    right: 75%;
+}
+.ritual__card:nth-child(2) {
+    left: 25%;
+    right: 50%;
+}
+.ritual__card:nth-child(3) {
+    left: 50%;
+    right: 25%;
+}
+.ritual__card:nth-child(4) {
+    left: 75%;
+    right: 0;
+}
+
+.ritual__card--blue {
+    background: var(--blue);
+}
+.ritual__card--green {
+    background: var(--green);
+}
+.ritual__card--peach {
+    background: var(--peach);
+}
+.ritual__card--pink {
+    background: var(--pink);
+}
+
+.ritual__number {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: 4.8rem;
+    line-height: 1;
+}
+.ritual__card--blue .ritual__number {
+    color: var(--blue-ink);
+}
+.ritual__card--green .ritual__number {
+    color: var(--green-ink);
+}
+.ritual__card--peach .ritual__number {
+    color: var(--rust);
+}
+.ritual__card--pink .ritual__number {
+    color: var(--plum);
+}
+
+.ritual__card h3 {
+    margin-top: 1.2rem;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 2rem;
+    line-height: 1.4;
+}
+.ritual__card p {
+    margin-top: 1.2rem;
+    font-size: 1.4rem;
+    line-height: 1.625;
+    color: rgba(36, 30, 26, 0.7);
+}
+.ritual__number {
+    margin: 0;
+}
