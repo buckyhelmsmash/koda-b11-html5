@@ -43,20 +43,28 @@ body {
     border-bottom: 2px solid var(--ink);
 }
 
-.site-nav,
+.site-nav {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 40rem;
+    height: 4rem;
+    line-height: 4rem;
+    text-align: center;
+}
+
 .site-header .btn {
     position: absolute;
-    top: 50%;
-}
-
-.site-nav {
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-
-.site-header .btn {
+    top: 0;
+    bottom: 0;
     right: 4rem;
-    transform: translateY(-50%);
+    margin-top: auto;
+    margin-bottom: auto;
+    height: 3.6rem;
+    line-height: 1.6rem;
 }
 
 .site-nav a {
