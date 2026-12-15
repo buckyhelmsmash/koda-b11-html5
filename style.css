@@ -1,0 +1,59 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    font-size: 62.5%;
+}
+
+:root {
+    --ink: #241e1a; /* near-black, borders & text */
+    --cream: #faf5e9; /* page background */
+    --rust: #bc4d28; /* accent buttons */
+    --yellow: #efad32; /* marquee band */
+    --pink: #f3cee5;
+    --peach: #fcd4c3;
+    --green: #c4e2b4;
+    --blue: #bee6f3;
+    --plum: #733160;
+    --muted: #625d56; /* secondary text */
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.6rem;
+    color: var(--ink);
+    background: var(--cream);
+    width: 100%;
+    max-width: 144rem;
+    margin: 0 auto;
+}
+
+.section {
+    position: relative;
+    padding: 8rem 14.4rem;
+}
+
+.site-header {
+    position: relative;
+    padding: 1.6rem 4rem;
+    border-bottom: 2px solid var(--ink);
+}
+
+.site-nav,
+.site-header .btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.site-nav {
+    right: 12rem;
+}
+
+.site-header .btn {
+    right: 4rem;
+}
