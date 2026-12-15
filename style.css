@@ -73,3 +73,44 @@ body {
     color: var(--cream);
     box-shadow: 4px 4px 0 var(--ink);
 }
+
+.hero {
+    position: relative;
+    padding: 8rem 4rem 9.6rem;
+    border-bottom: 2px solid var(--ink);
+}
+
+.hero__plant-right {
+    position: absolute;
+    top: 4rem;
+    right: 0;
+}
+.hero__plant-left {
+    position: absolute;
+    top: -6rem;
+    left: -6rem;
+}
+
+.hl {
+    padding: 0 1.2rem;
+    border: 2px solid var(--ink);
+}
+.hl--yellow {
+    background: var(--yellow);
+}
+.hl--pink {
+    background: var(--pink);
+}
+
+.marquee {
+    background: var(--yellow);
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    padding: 1.5rem 2.4rem;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
