@@ -205,3 +205,69 @@ body {
 .marquee p {
     overflow: hidden;
 }
+
+/*          SERVICES            */
+
+.services {
+    position: relative;
+    padding: 8rem 14.4rem;
+    border-bottom: 2px solid var(--ink);
+}
+
+.services__header {
+    position: relative;
+}
+.services__header .eyebrow {
+    margin-block-end: 1.2rem;
+}
+.services__header h2 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 6rem;
+    line-height: 1;
+}
+.services__note {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 34rem;
+    font-size: 1.4rem;
+    line-height: 1.43;
+    color: var(--muted);
+}
+
+.services__tabs {
+    margin-top: 3.2rem;
+}
+.tab {
+    margin-right: 0.8rem;
+    padding: 0.8rem 1.6rem;
+    border: 2px solid var(--ink);
+    background: #fff;
+    color: var(--ink);
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.tab--active {
+    background: var(--rust);
+    color: var(--cream);
+    box-shadow: 4px 4px 0 var(--ink);
+}
+
+.price-card {
+    position: relative;
+    margin-top: 3.2rem;
+    height: 32.8rem;
+    border: 2px solid var(--ink);
+    box-shadow: 8px 8px 0 var(--ink);
+}
+.price-card__info {
+    width: 45.45%;
+    height: 100%;
+    padding: 4rem;
+    background: var(--peach);
+}
