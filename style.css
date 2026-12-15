@@ -258,6 +258,7 @@ body {
     box-shadow: 4px 4px 0 var(--ink);
 }
 
+/*parent*/
 .price-card {
     position: relative;
     margin-top: 3.2rem;
@@ -265,9 +266,67 @@ body {
     border: 2px solid var(--ink);
     box-shadow: 8px 8px 0 var(--ink);
 }
+/*left*/
 .price-card__info {
-    width: 45.45%;
+    width: 45%;
     height: 100%;
     padding: 4rem;
     background: var(--peach);
+}
+.price-card__info img {
+    width: 5rem;
+    height: 8rem;
+    margin-block-end: 1.5rem;
+}
+.price-card__info h3 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-block-end: 1.5rem;
+}
+.price-card__desc {
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: rgba(36, 30, 26, 0.8);
+}
+.price-card__timing {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(36, 30, 26, 0.7);
+    margin-block-start: 1.5rem;
+}
+
+/*right*/
+.price-card__list {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 55%;
+    height: 100%;
+    margin: 0;
+    padding: 0 0 3.6rem;
+    list-style: none;
+    background: white;
+}
+.price-card__list li {
+    position: relative;
+    padding: 1.5rem 3rem;
+    border-bottom: 2px solid var(--ink);
+}
+.price-card__list li:last-child {
+    border-bottom: none;
+}
+.price-card__list strong {
+    position: absolute;
+    right: 3rem;
+    top: 1.5rem;
+    color: var(--rust);
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 1.5;
 }
