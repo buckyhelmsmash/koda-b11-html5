@@ -112,13 +112,13 @@ body {
 
 .hero__plant-right {
     position: absolute;
-    top: 4rem;
-    right: 0;
+    top: 0;
+    right: -8rem;
 }
 .hero__plant-left {
     position: absolute;
     bottom: -6rem;
-    left: -6rem;
+    left: -8rem;
     z-index: -1;
 }
 
