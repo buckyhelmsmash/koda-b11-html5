@@ -57,3 +57,19 @@ body {
 .site-header .btn {
     right: 4rem;
 }
+
+.btn {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 1.04rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 0.8rem 1.6rem;
+    border: 2px solid var(--ink);
+}
+.btn--rust {
+    background: var(--rust);
+    color: var(--cream);
+    box-shadow: 4px 4px 0 var(--ink);
+}
