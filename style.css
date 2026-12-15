@@ -47,16 +47,18 @@ body {
 .site-header .btn {
     position: absolute;
     top: 50%;
-    transform: translateY(-50%);
 }
 
 .site-nav {
-    right: 12rem;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
 
 .site-header .btn {
     right: 4rem;
+    transform: translateY(-50%);
 }
+
 .site-nav a {
     margin-inline-start: 2.8rem;
     color: var(--ink);
@@ -116,6 +118,7 @@ body {
     font-family: "Quicksand", sans-serif;
     font-weight: 600;
     font-size: 1rem;
+    margin-block-end: 2rem;
     letter-spacing: 0.32em;
     text-transform: uppercase;
     color: var(--rust);
@@ -127,6 +130,13 @@ body {
     font-size: 1.6rem;
     line-height: 1.625;
     color: rgba(36, 30, 26, 0.8);
+}
+.hero__content {
+    /*background: red;*/
+    position: relative;
+    width: 60rem;
+    margin-inline-start: 10rem;
+    margin-inline-end: auto;
 }
 
 .hl {
