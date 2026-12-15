@@ -20,6 +20,7 @@ html {
     --blue: #bee6f3;
     --plum: #733160;
     --muted: #625d56; /* secondary text */
+    --yellow-pale: #fae7b3;
 }
 
 body {
@@ -434,4 +435,146 @@ body {
 }
 .ritual__number {
     margin: 0;
+}
+
+/*          TEAM            */
+.team {
+    position: relative;
+    padding: 8rem 14.4rem;
+    background: var(--ink);
+    border-bottom: 2px solid var(--ink);
+}
+
+.eyebrow--yellow {
+    color: var(--yellow);
+}
+.team .eyebrow {
+    margin-block-end: 1.2rem;
+}
+
+.team h2 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 6rem;
+    line-height: 1.25;
+    color: var(--cream);
+}
+
+.team__lead {
+    width: 65rem;
+    margin-top: 1rem;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: #faf5e9;
+}
+
+.team__grid {
+    position: relative;
+    margin-top: 3.6rem;
+    margin-inline: -1.2rem;
+    height: 65rem;
+}
+
+.team-card {
+    position: absolute;
+    margin-inline: 1.2rem;
+    padding: 2.8rem;
+    border: 2px solid var(--cream);
+}
+
+/* row 1 */
+.team-card--wide {
+    left: 0;
+    right: 33.33%;
+    top: 0;
+    height: 30.3rem;
+}
+.team-card--pink {
+    left: 66.67%;
+    right: 0;
+    top: 0;
+    height: 30.3rem;
+}
+
+/* row 2 */
+.team-card--green {
+    left: 0;
+    right: 66.67%;
+    top: 32.7rem;
+    height: 27.1rem;
+}
+.team-card--yellow {
+    left: 33.33%;
+    right: 33.33%;
+    top: 33.4rem;
+    height: 27.1rem;
+}
+.team-card--blue {
+    left: 66.67%;
+    right: 0;
+    top: 33.4rem;
+    height: 27.1rem;
+}
+
+.team-card h3 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 3rem;
+    line-height: 1.2;
+}
+.team-card__role {
+    margin-top: 0.8rem;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 400;
+    font-size: 0.93rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: rgba(36, 30, 26, 0.7);
+}
+.team-card__bio {
+    margin-top: 1.9rem;
+    font-size: 1.4rem;
+    line-height: 1.625;
+    color: rgba(36, 30, 26, 0.85);
+}
+
+/* IKON DAUN*/
+.team-card__icon {
+    position: absolute;
+    top: 2.8rem;
+    right: 2.8rem;
+    width: 3.2rem;
+    height: 4.8rem;
+}
+
+.team-card__chips {
+    margin: 2.4rem 0 0;
+    list-style: none;
+}
+.team-card__chips li {
+    margin-top: 0.8rem;
+    margin-right: 0.8rem;
+    padding: 0.6rem 1.2rem;
+    border: 1px solid var(--ink);
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: 0.88rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+}
+
+.team-card--peach {
+    background: var(--peach);
+}
+.team-card--pink {
+    background: var(--pink);
+}
+.team-card--green {
+    background: var(--green);
+}
+.team-card--yellow {
+    background: var(--yellow-pale);
+}
+.team-card--blue {
+    background: var(--blue);
 }
