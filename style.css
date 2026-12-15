@@ -84,7 +84,7 @@ body {
     font-family: "Quicksand", sans-serif;
     font-weight: 600;
     font-size: 3.4rem;
-    letter-spacing: 0.9em;
+    letter-spacing: 0.09em;
     text-transform: uppercase;
 }
 .btn {
@@ -119,7 +119,7 @@ body {
     position: absolute;
     bottom: -6rem;
     left: -8rem;
-    z-index: -1;
+    /*z-index: -1;*/
 }
 
 .eyebrow {
