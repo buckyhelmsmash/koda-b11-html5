@@ -131,6 +131,14 @@ body {
     text-transform: uppercase;
     color: var(--rust);
 }
+.hero h1 {
+    margin-top: 2.4rem;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: 8rem;
+    line-height: 0.95;
+    width: 89.6rem;
+}
 
 .hero__lead {
     width: 57.6rem;
@@ -143,18 +151,19 @@ body {
     /*background: red;*/
     position: relative;
     width: 60rem;
-    margin-inline-start: 10rem;
+    margin-inline-start: 5%;
     margin-inline-end: auto;
 }
 
 .hl {
-    padding: 0 1.2rem;
+    padding: 0 1.5rem;
     border: 2px solid var(--ink);
 }
 .hl--yellow {
     background: var(--yellow);
 }
 .hl--pink {
+    /*margin-block-start: 10rem;*/
     background: var(--pink);
 }
 
