@@ -28,7 +28,7 @@ Every section follows the same pattern:
 
 1. The section gets `position: relative` and becomes the positioning context.
 2. Anything that sits beside something else gets `position: absolute` with `left`, `right`, `top`, or `bottom`.
-3. Gaps between columns come from margins. Pinning a card with both `left` and `right` and adding side margins gives equal-width columns without `calc()`.
+3. Gaps between columns come from margins. Pinning a card with both `left` and `right` and adding side margins gives equal-width columns`.
 
 Centering uses auto margins. For example, `top: 0; bottom: 0; margin: auto` with a fixed height centers the header nav.
 
