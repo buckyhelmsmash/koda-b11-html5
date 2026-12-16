@@ -589,17 +589,16 @@ body {
     border-radius: 50%;
     background-color: #25d366;
     color: #ffffff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     text-decoration: none;
-    transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
+    text-align: center;
+    line-height: 56px;
 }
 
 .wa-sticky:hover {
-    transform: translateY(-2px);
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.wa-icon {
+    vertical-align: middle;
 }
