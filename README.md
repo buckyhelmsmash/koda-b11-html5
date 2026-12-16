@@ -41,3 +41,7 @@ Centering uses auto margins. For example, `top: 0; bottom: 0; margin: auto` with
 ## Assets
 
 All ten files in `assets/` were exported from the Figma file: two hero plants, the services icon, five stylist icons, the FAQ plant, and the footer logo.
+
+## Reference
+
+![Design Reference](reference.png)
